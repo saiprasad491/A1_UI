@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Queries</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      @media screen and (max-width: 1600px) {
+        body {
+          background-color: blue;
+        }
+        .content {
+          background-color: rgb(198, 20, 106);
+          color: aliceblue;
+          font-size: 14px;
+        }
+      }
+      @media screen and (max-width: 1400px) {
+        body {
+          background-color: brown;
+        }
+        .content {
+          background-color: rgb(174, 20, 198);
+          color: aliceblue;
+          font-size: 16px;
+        }
+      }
+      @media screen and (max-width: 1200px) {
+        body {
+          background-color: rebeccapurple;
+        }
+        .content {
+          background-color: rgb(67, 20, 198);
+          color: aliceblue;
+          font-size: 16px;
+        }
+      }
+      @media screen and (max-width: 1000px) {
+        body {
+          background-color: black;
+        }
+        .content {
+          background-color: rgb(20, 198, 195);
+          color: aliceblue;
+          font-size: 16px;
+        }
+      }
+      @media screen and (max-width: 800px) {
+        body {
+          background-color: crimson;
+        }
+        .content {
+          background-color: rgb(76, 198, 20);
+          color: aliceblue;
+          font-size: 18px;
+        }
+      }
+      @media screen and (max-width: 786px) {
+        body {
+          background-color: palegreen;
+        }
+        .content {
+          background-color: rgb(198, 195, 20);
+          color: aliceblue;
+          font-size: 20px;
+        }
+      }
+      @media screen and (max-width: 576px) {
+        body {
+          background-color: tomato;
+        }
+        .content {
+          background-color: rgb(20, 115, 198);
+          color: aliceblue;
+          font-size: 24px;
+        }
+        .center {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+        }
+      }
+      .box {
+        height: 150px;
+        width: 100px;
+        border: 2px solid;
+        margin: 50px 40px;
+        background-color: aliceblue;
+      }
+      .center {
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <h2>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, quo?
+      </h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. A repellat
+        iste, laudantium culpa odio eligendi quaerat consectetur nostrum quia ex
+        illum molestiae veniam! Asperiores, iste ipsa autem dolores sapiente
+        suscipit.
+      </p>
+    </div>
+    <div class="center">
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+    </div>
+  </body>
+</html>

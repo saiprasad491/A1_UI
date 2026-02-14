@@ -1,0 +1,59 @@
+*{
+  margin: 10px;
+  padding: 10px;
+}
+span{
+  background-color: yellow;  
+  color: navy;
+}
+hr{
+  padding: 0%;
+  margin-bottom: 40px;
+}
+div{
+  height: 100px;
+  width: 150px;
+}
+.box1{
+  border: 4px solid navy;
+}
+.box2{
+  border: 4px dotted red;
+}
+.box3{
+  border: 4px double green;
+}
+.box4{
+  border: 4px dashed blue;
+}
+.box5{
+  border: 8px groove blue;
+}
+.box6{
+  border: 8px ridge blue;
+}
+.box7{
+  border: 8px inset blue;
+}
+.box8{
+  border: 8px outset blue;
+}
+.box9{
+  border: none;
+  background-color: tomato;
+}
+
+
+#marginDemo{
+  border:2px solid brown;
+  background-image: url("../assets/bg.png");
+  background-position: center;
+  /* background-attachment: fixed; */
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: blanchedalmond;
+  padding: 20px;
+  height: 200px;
+  width: 220px;
+
+}

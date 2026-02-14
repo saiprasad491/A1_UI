@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positions</title>
+  <style>
+    .main{
+      height:80vh;
+      width: 90vw;
+      display: grid;
+      place-items: center;
+      background-color: aqua;
+    }
+    .center{
+      height: 60%;
+      width: 60%;      
+      background-color: aquamarine;
+      padding: 40px;
+    }
+    .box{
+      height: 100px;
+      width: 100px;
+      border: 2px solid red;
+      display: inline-block;
+    }
+    .box1{
+      background-color: rebeccapurple;
+    }
+    .box2{
+      background-color: yellowgreen;
+    }
+    .box3{
+      background-color: red;
+      position: relative;
+      top: 20px;
+      left: 10px;
+    }
+    .box4{
+      background-color: purple;
+    }
+    .box5{
+      background-color: lime;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Relative Positioning</h1>
+  <div class="main">
+    <div class="center">
+      <div class="box box1"></div>
+      <div class="box box2"></div>
+      <div class="box box3"></div>
+      <div class="box box4"></div>
+      <div class="box box5"></div>
+    </div>
+  </div>
+</body>
+</html>

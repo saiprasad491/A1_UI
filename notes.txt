@@ -1,0 +1,277 @@
+to take full web page screenshot ==> ctrl + shift + p
+
+
+              Table Tag Example
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>All HTML Practice</title>
+    </head>
+    <body>
+      <center>
+        <table border="1" cellspacing="10px" cellpadding="10px" bgcolor="cyan" width="100%">
+        <caption>
+          Table Example
+        </caption>
+        <thead>
+          <tr>
+            <th>SL No.</th>
+            <th>Name</th>
+            <th>Mob</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Saiprasad Sahoo</td>
+            <td>
+              <a href="tel:6372006220"
+                >6372006220
+              </a>
+            </td>
+            <td>
+              <a href="mailto:saiprasadsahoo491@gmail.com"
+                >saiprasadsahoo491@gmail.com
+              </a>
+            </td>
+          </tr>
+          <tfoot>
+            <tr>
+              <td colspan="4">
+                &copy; 2026
+              </td>
+            </tr>
+          </tfoot>
+        </tbody>
+      </table>
+      </center>
+    </body>
+  </html>
+
+
+
+
+              Form tag Example
+
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./favicon.png" />
+    <title>Form Demo</title>
+  </head>
+  <body>
+    <center>
+      <fieldset>
+        <legend>Registration Form</legend>
+        <form action="" method="get" novalidate>
+          <label for="name">Fullname:</label>
+          <input
+            name="name"
+            type="text"
+            size="30"
+            placeholder="Enter your name"
+            required
+            autofocus
+          />
+          <br /><br />
+          <label for="pwd">Password:</label>
+          <input
+            name="pwd"
+            type="password"
+            placeholder="Enter your password"
+            minlength="3"
+            maxlength="8"
+            required
+          />
+          <br /><br />
+          <label for="age">Age:</label>
+          <input
+            name="age"
+            type="number"
+            placeholder="Enter your age"
+            min="20"
+            max="60"
+            value="20"
+            required
+          />
+          <br /><br />
+          <label for="gender">Gender:</label>
+          <input type="radio" value="male" name="gender" />Male
+          <input type="radio" value="female" name="gender" />FeMale
+          <input type="radio" value="other" name="gender" />Other <br /><br />
+          <label for="Languages">Languages</label>
+          <input type="checkbox" name="Languages" value="english" />English
+          <input type="checkbox" name="Languages" value="hindi" />Hindi
+          <input type="checkbox" name="Languages" value="odia" />Odia
+          <br /><br />
+          <label for="color">Choose color:</label>
+          <input type="color" name="color" />
+          <br /><br />
+          <label for="img">Choose photo:</label>
+          <input type="image" name="img" src="./favicon.png" />
+          <br /><br />
+          <label for="dt">D.O.B:</label>
+          <input type="date" name="dt" />
+          <br /><br />
+          <label for="dtl">Date Time:</label>
+          <input type="datetime-local" name="dtl" />
+          <br /><br />
+          <label for="email">Email:</label>
+          <input type="email" name="email" required />
+          <br /><br />
+          <label for="file">Choose file:</label>
+          <input type="file" multiple name="file" required />
+          <br /><br />
+          <label for="month">Month:</label>
+          <input type="month" name="month" required />
+          <br /><br />
+          <label for="week">Week:</label>
+          <input type="week" name="week" required />
+          <br /><br />
+          <label for="range">Range:</label>
+          <input
+            type="range"
+            name="range"
+            value="10"
+            min="10"
+            max="100"
+            step="10"
+            required
+          />
+          <br /><br />
+          <label for="search">Search:</label>
+          <input type="search" name="search" />
+          <br /><br />
+          <label for="time">Time:</label>
+          <input type="time" name="time" />
+          <br /><br />
+          <label for="url">URL:</label>
+          <input type="url" name="url" />
+          <br /><br />
+
+          <label for="state">State:</label>
+          <select name="state/city">
+            <optgroup label="Odisha">
+              <option value="Cuttack">Cuttack</option>
+              <option value="Dhenkanal">Dhenkanal</option>
+              <option value="Bhubaneswar">Bhubaneswar</option>
+            </optgroup>
+            <option value="Maharasthra">Maharasthra</option>
+            <option value="UP">UP</option>
+            <option value="Bihar">Bihar</option>
+          </select>
+          <br /><br />
+
+          <label for="comment">Comment:</label>
+          <textarea
+            name="comment"
+            rows="5"
+            cols="20"
+            placeholder="Enter your comments"
+          ></textarea>
+          <br /><br />
+
+          <label for="country">Country:</label>
+          <input type="text" name="country" list="listitems" />
+          <datalist id="listitems">
+            <option value="India">India</option>
+            <option value="Indonasia">Indonasia</option>
+            <option value="America">America</option>
+            <option value="Bhutan">Bhutan</option>
+            <option value="Bhopal">Bhopal</option>
+          </datalist>
+          <br /><br />
+
+          <input type="submit" value="submit" />
+        </form>
+      </fieldset>
+    </center>
+  </body>
+</html>
+             
+========================  CSS ========================
+  <style>
+    body{
+      background-image: url(../assets/bg.png);
+      background-attachment: fixed;
+      background-position: center;
+      /* background-position: right; */
+      background-repeat: no-repeat;
+      /* background-repeat: repeat-y; */
+      /* background-repeat: repeat-x; */
+    }
+  </style>
+  Types of css:-
+  i. inline
+    e.g. <p style="background-color: blue; color: aliceblue;" >This is paragraph - 1</p>
+  ii. internal
+    e.g. 
+      <style>
+        p{
+          background-color: blueviolet;
+          color: brown;
+        }
+      </style>
+  iii. external
+    <head>
+    <link rel="stylesheet" href="./style.css">
+    </head>
+      style.css
+    *{
+      margin: 10px;
+      padding: 10px;
+    }
+    span{
+      background-color: yellow;  
+      color: navy;
+    }
+  Types of selectors :-
+  i. Simple selectors
+    id, class, tag name
+  ii. Combinator selectors
+  iii. Pseudo class selectors
+  iv.  Pseudo element selectors
+  v. Attribute selectors
+
+  CSS borders 3 properties
+  border-width:4px;
+  border-style: solid;
+  border-color: red;
+  border shorthand
+  border: border-width border-style border-color;
+  .box1{
+    border: 4px solid navy;
+  }
+  .box2{
+    border: 4px dotted red;
+  }
+  .box3{
+    border: 4px double green;
+  }
+  .box4{
+    border: 4px dashed blue;
+  }
+  .box5{
+    border: 8px groove blue;
+  }
+  .box6{
+    border: 8px ridge blue;
+  }
+  .box7{
+    border: 8px inset blue;
+  }
+  .box8{
+    border: 8px outset blue;
+  }
+  .box9{
+    border: none;
+    background-color: tomato;
+  }
+
+  
+

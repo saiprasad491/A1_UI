@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Float</title>
+  <style>
+    .box{
+      height: 45vh;
+      width:70vw;
+      border: 4px solid red;
+      margin-bottom: 20px;
+      border-radius: 25%;
+    }
+    .innerBox{
+      height: 200px;
+      width: 200px;
+      border:1px solid ;
+      float: left;
+      margin:20px 10px;
+      border-radius: 50%;
+    }
+    .red{
+      background-color: red;
+    }
+    .yellow{
+      background-color: yellow;
+    }
+    .green{
+      background-color: greenyellow;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-shadow: 2px 2px 2px red; word-spacing: 10px;letter-spacing: 4px; text-align: center;" >CSS Float Property</h2>
+  <div class="box">
+    <div class="innerBox red"></div>
+    <div class="innerBox yellow"></div>
+    <div class="innerBox green"></div>
+  </div>
+  <div class="box">
+    <div class="innerBox red"></div>
+    <div class="innerBox yellow"></div>
+    <div class="innerBox green"></div>
+  </div>
+</body>
+</html>

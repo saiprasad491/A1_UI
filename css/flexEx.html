@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Example</title>
+  <style>
+    *{
+      margin: 0;
+    }
+    .main{
+      height: 500px;
+      width: 100%;
+      background-color: aquamarine;
+      padding: 10px;
+      display: flex;
+    }
+    .first,.second{
+      width: 50%;
+      height: 100%;
+      justify-content: space-around;
+    }
+    .first img{
+      height: 100%;
+      width: 100%;
+      border-radius: 40px;
+    }
+    .a{
+      display: flex;
+      flex-direction: row-reverse;
+    }
+    .second h2{
+      font-size: 20px;
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 10px;
+      background-color: aqua;
+    }
+    .second p{
+      font-size: 18px;
+      font-family: cursive;
+      background-color: blue;
+      color: aliceblue;
+    }
+  </style>
+</head>
+<body>
+  <h2>Flex Example</h2>
+  <div class="main">
+    <div class="first">
+      <img src="../assets/bg2.png" alt="">
+    </div>
+    <div class="second">
+      <h2>My Picture</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, consequatur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam facilis accusantium atque neque saepe officia quia quis, iusto, veniam beatae cumque explicabo corrupti libero voluptatum! Voluptatibus minus doloribus vitae facilis.
+      </p>
+    </div>
+  </div>
+  <div class="main a">
+    <div class="first">
+      <img src="../assets/bg2.png" alt="">
+    </div>
+    <div class="second">
+      <h2>My Picture</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, consequatur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam facilis accusantium atque neque saepe officia quia quis, iusto, veniam beatae cumque explicabo corrupti libero voluptatum! Voluptatibus minus doloribus vitae facilis.
+      </p>
+    </div>
+  </div>
+  <div class="main b">
+    <div class="first">
+      <img src="../assets/bg2.png" alt="">
+    </div>
+    <div class="second">
+      <h2>My Picture</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, consequatur?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam facilis accusantium atque neque saepe officia quia quis, iusto, veniam beatae cumque explicabo corrupti libero voluptatum! Voluptatibus minus doloribus vitae facilis.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

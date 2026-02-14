@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex </title>
+  <style>
+    *{
+      margin: 0;
+    }
+    .main{
+      height: 90vh;
+      width:50vw;
+      background-color: lavender;
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      flex-wrap: wrap-reverse;
+      /* flex-wrap: wrap; */
+      /* flex-wrap: nowrap; */
+      /* justify-content: flex-end; */
+      /* justify-content: space-evenly; */
+      /* justify-content: space-between; */
+      /* justify-content: space-around; */
+      /* justify-content: center; */
+      /* justify-content: baseline; */
+      /* flex-direction: column-reverse; */
+      /* flex-direction: row-reverse; */
+      /* flex-direction: row; */
+      /* flex-direction: column; */
+    }
+    .box{
+      height: 100px;
+      width:100px;
+      display: grid;
+      place-items: center;
+      border:1px solid;
+      color: #fff;
+    }
+    #box1{
+      background-color: blue;
+    }
+    #box2{
+      background-color: yellow;
+    }
+    #box3{
+      background-color: red;
+    }
+    #box4{
+      background-color: teal;
+    }
+    #box5{
+      background-color: orange;
+    }
+    #box6{
+      background-color: orangered;
+    }
+    #box7{
+      background-color: orchid;
+    }
+    #box8{
+      background-color: palevioletred;
+    }
+    #box9{
+      background-color: magenta;
+    }
+    #box10{
+      background-color: mediumspringgreen;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Flex Property</h2>
+  <div class="main">
+    <div class="box" id="box1">Box1</div>
+    <div class="box" id="box2">Box2</div>
+    <div class="box" id="box3">Box3</div>
+    <div class="box" id="box4">Box4</div>
+    <div class="box" id="box5">Box5</div>
+    <div class="box" id="box6">Box6</div>
+    <div class="box" id="box7">Box7</div>
+    <div class="box" id="box8">Box8</div>
+    <div class="box" id="box9">Box9</div>
+    <div class="box" id="box10">Box10</div>
+  </div>
+</body>
+</html>

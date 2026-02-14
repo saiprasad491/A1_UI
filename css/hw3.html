@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+    *{
+      margin: 0;
+    }
+    .main{
+      background-color: aqua;
+      height: 100vh;
+      width: 100vw;
+      display: grid;
+      place-items: center;
+    }
+    .parent{
+      height:70vh;
+      width: 70vw;
+      background-color: blanchedalmond;
+      
+    }
+    .first,.second,.third{
+      display: flex;
+      justify-content: space-evenly;
+      padding:20px;
+    }
+    .child{
+      display: flex;
+      flex-direction: column;
+    }
+    label{
+      font-size: 30px;
+      font-weight: 300;
+    }
+    input{
+      padding:10px 20px;
+      font-size: 24px;
+    }
+    .btn{
+      width: 100%;
+      display: grid;
+      place-items: center;
+    }
+    .btn button{
+      padding: 18px 10px;
+      font-size: 24px;
+    }
+  </style>
+  
+</head>
+<body>
+  <div class="main">
+    <div class="parent">
+      <div class="first">
+        <div class="child">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="">
+      </div>
+      <div class="child">
+        <label for="em">Email</label>
+        <input type="email" name="em" id="">
+      </div>
+      </div>
+      <div class="second">
+        <div class="child">
+        <label for="ph">Phone</label>
+        <input type="text" name="ph" id="">
+      </div>
+      <div class="child">
+        <label for="city">City</label>
+        <input type="text" name="city" id="">
+      </div>
+      </div>
+      <div class="third">
+        <div class="child">
+        <label for="state">State</label>
+        <input type="text" name="state" id="">
+      </div>
+      <div class="child">
+        <label for="pin">Pin code</label>
+        <input type="text" name="pin" id="">
+      </div>
+      </div>
+
+      <div class="btn">
+        <button onclick="submit('hi')">Submit</button>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

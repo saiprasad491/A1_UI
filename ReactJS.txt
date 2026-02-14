@@ -1,0 +1,539 @@
+Class 1
+
+React JS ===============>
+It is a JS library which is used for frontend development.
+React JS is declarative, efficient and flexible JS library for building reusable UI component in React JS (SPA).
+UI Development
+SPA - Single Page Application
+JSX - JavaScript XML
+
+ReactJS>node -v   
+v22.16.0
+
+>npm i --save-dev web-vitals
+
+>  cd civix
+>  npm start
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <h2>
+      Hello React JS
+    </h2>
+  </div>
+)
+
+Class 2
+> npx create-react-app demo
+    or
+> npm init react-app my-app
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+var name = "Saiprasad";
+
+function fun(){
+  return 4+5;
+}
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <h2>
+      name: {name}
+    </h2>
+    <p>
+      Sum is : {fun()}
+    </p>
+  </div>
+)
+
+=================================================
+delete all files from public folder except index.html and delete all files from src folder and create a index.js file in src folder.
+=================================================
+index.js
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+
+root.render(
+  <React.Fragment>
+    <ol>
+      <li>Java</li>
+      <li>PHP</li>
+      <li>Angular</li>
+      <li>React JS</li>
+    </ol>
+    <hr></hr>
+    <table border="2px" width="100%" cellSpacing="5px" cellPadding="10px" >
+      <thead>
+        <tr>
+          <th>Name : </th>
+          <th>Email : </th>
+          <th>Course : </th>
+          <th>Phone : </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Saiprasad Sahoo</td>
+          <td>sai@gmail.com</td>
+          <td>React JS, Java, Salesforce</td>
+          <td>+91 6711 1937 92</td>
+        </tr>
+        <tr>
+          <td>Saiprasad Sahoo</td>
+          <td>sai@gmail.com</td>
+          <td>React JS, Java, Salesforce</td>
+          <td>+91 6711 1937 92</td>
+        </tr>
+        <tr>
+          <td>Saiprasad Sahoo</td>
+          <td>sai@gmail.com</td>
+          <td>React JS, Java, Salesforce</td>
+          <td>+91 6711 1937 92</td>
+        </tr>
+        <tr>
+          <td>Saiprasad Sahoo</td>
+          <td>sai@gmail.com</td>
+          <td>React JS, Java, Salesforce</td>
+          <td>+91 6711 1937 92</td>
+        </tr>
+        <tr>
+          <td>Saiprasad Sahoo</td>
+          <td>sai@gmail.com</td>
+          <td>React JS, Java, Salesforce</td>
+          <td>+91 6711 1937 92</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr></hr>
+    
+  </React.Fragment>
+)
+
+Class 3
+    class components and functional components
+Class 4
+    rcc == short cut to create class component
+    
+    // import React, { Component } from 'react'
+
+    // export default class StateManagementExample extends Component {
+
+    //   constructor(){
+    //     super()
+    //     this.num = 1;
+    //   }
+    //   increment(){
+    //     this.num++;
+    //     console.log(this.num);
+    //   }
+    //   decrement(){
+    //     this.num--;
+    //     console.log(this.num);
+    //   }
+    //   render() {
+    //     return (
+    //       <>
+    //         <h2>State Management Example</h2>
+    //         <hr />
+    //         <h2> Number is {this.num} </h2>
+    //         <button onClick={()=>this.increment()} >+</button>
+    //         <button onClick={()=>this.decrement()} >-</button>
+    //       </>
+    //     )
+    //   }
+    // }
+
+
+
+    import React, { Component } from 'react'
+
+    export default class StateManagementExample extends Component {
+
+      constructor(){
+        super()
+        this.state = {num:1};
+      }
+      increment(){
+        this.setState({num:this.state.num+1})
+      }
+      decrement(){
+        if(this.state.num>0)
+        this.setState({num:this.state.num-1})
+      }
+      render() {
+        return (
+          <>
+            <h2>State Management Example</h2>
+            <hr />
+            <h2> Number is {this.state.num} </h2>
+            <button style={{"fontSize":"50px","color":"green","padding":"10px","margin":"10px 5px","backgroundColor":"yellow"}} onClick={()=>this.increment()} >+</button>
+            <button style={{"fontSize":"50px","color":"red","padding":"10px","margin":"10px 5px","backgroundColor":"yellow"}} onClick={()=>this.decrement()} >-</button>
+          </>
+        )
+      }
+    }
+
+    StateManagementExample with functional component
+    
+    import React, { useState } from 'react'
+
+    export default function StateManagementExample2() {
+      var [num,setNum] = useState(1);
+
+      function increment(){
+        setNum(num+1);
+      }
+      function decrement(){
+        if(num>0)
+        setNum(--num);
+      }
+
+      return (
+        <>
+          <h2>State Management Example with Functional components</h2>
+          <hr />
+          <h3> Number = {num} </h3>
+          <button onClick={increment} >+</button>
+          <button onClick={decrement} >-</button>
+        </>
+      )
+    }
+
+
+    Lifting state =============================>
+    Parent.JSX
+    import React, { Component } from "react";
+    import Child from "./Child";
+
+    export default class Parent extends Component {
+      render() {
+        return (
+          <div
+            style={{ border: "2px solid blue", margin: "10px", padding: "10px" }}
+          >
+            <h2>This is Parent Component (Class Component Example)</h2>
+
+            <hr />
+            <Child
+              name="Saiprasad Sahoo"
+              email="sai@gmail.com"
+              city="DKL"
+              state="OD"
+            ></Child>
+          </div>
+        );
+      }
+    }
+
+    Child.JSX
+    import React, { Component } from 'react'
+
+    export default class Child extends Component {
+      render() {
+        return (
+          <div style={{border:"2px solid red",padding:"10px",margin:"12px"}}>
+            <h2>Child Component</h2>
+            <hr />
+            <h3>Name : {this.props.name} </h3>
+            <h3>Email : {this.props.email} </h3>
+            <h3>City : {this.props.city} </h3>
+            <h3>State : {this.props.state} </h3>
+          </div>
+        )
+      }
+    }
+
+    index.js
+
+    //Lifting state example
+    import React from "react";
+    import ReactDOM from "react-dom/client";
+    import Parent from "./Components/LiftingState/classComponents/Parent";
+    import Child from "./Components/LiftingState/classComponents/Child";
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(
+      <>
+        <h1>Lifting State Example</h1>
+        <hr/>
+        <Parent>
+          <Child/>
+        </Parent>
+      </>
+    )
+
+Class 5
+    Functional components with props
+    Child.JSX
+    import React from 'react'
+
+    export default function Child(props) {
+      return (
+        <div style={{border:"2px solid navy",color:"navy",margin:"12px",padding:"10px"}}>
+          <h2>Child Component</h2>
+          <hr />
+          <h3> Name : {props.name} </h3>
+          <h3> Email : {props.email} </h3>
+          <h3> City : {props.city} </h3>
+          <h3> State : {props.state} </h3>
+          
+        </div>
+      )
+    }
+
+
+    Parent.JSX
+
+    import React from 'react'
+    import Child from './Child'
+
+    export default function Parent() {
+      return (
+        <div style={{border:"2px solid tomato",margin:"12px",padding:"10px",color:"tomato"}}>
+          <h2>Parent Component</h2>
+          <hr />
+          <Child name="Saiprasad Sahoo" email="sai@gmail.com" state="OD" city="DKL" />
+          
+        </div>
+      )
+    }
+
+    index.js
+    //lifting state functional component example
+
+    import React from "react";
+    import ReactDOM from "react-dom/client";
+    import Child from "./Components/LiftingState/functionalComponents/Child";
+    import Parent from "./Components/LiftingState/functionalComponents/Parent";
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(
+      <>
+        <h2>Lifting State Functional component example</h2>
+        <hr></hr>
+        <Parent>
+        </Parent>
+
+      </>
+    )
+
+
+    Sending data from child to Parent
+    =================================
+
+    index.js
+    //Child to parent
+    import React from "react";
+    import ReactDOM from "react-dom/client";
+    import Parent from "./Components/childToParent/classComponents/Parent";
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(
+      <>
+        <h1>Inside index.js</h1>
+        <Parent></Parent>
+      </>
+    )
+
+    Parent.JSX
+    import React, { Component } from 'react'
+    import Child from './Child'
+
+    export default class Parent extends Component {
+
+      constructor()
+      {
+        super()
+        this.state={
+          id:"",
+          name:"",
+          email:""
+        }
+      }
+
+      getData=(data)=>{
+        this.setState({
+          id:data.id,
+          name:data.name,
+          email:data.email
+        })
+      }
+
+      render() {
+        return (
+          <div style={{border:"2px solid brown",margin:"12px",padding:"12px"}}>
+            <h2>Parent Component (class component example) </h2>
+            <h3> Id : {this.state.id} </h3>
+            <h3> Name : {this.state.name} </h3>
+            <h3> Email : {this.state.email} </h3>
+            <hr />
+            <Child getData={this.getData} ></Child>
+          </div>
+        )
+      }
+    }
+
+    child.JSX
+    import React, { Component } from 'react'
+
+    export default class Child extends Component {
+      render() {
+        return (
+          <div style={{border:"2px solid tomato",margin:"10px",padding:"10px"}} >
+            <h2>Child Component (class component example) </h2>
+            <hr />
+            <button onClick={()=>{
+              this.props.getData({
+                id:101,
+                name:"Saiprasad Sahoo",
+                email:"sai@gmail.com"
+              })
+            }} >Send data from child to Parent</button>        
+          </div>
+        )
+      }
+    }
+
+    index.JSX
+    //sending data from child to parent in functional component
+    import React from "react";
+    import ReactDOM from "react-dom/client";
+    import Parent from "./Components/childToParent/functionalComponents/Parent";
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(
+      <>
+        <h1>Sending data from child to parent in functional component</h1>
+        <hr></hr>
+        <Parent/>
+      </>
+    )
+
+    Parent.JSX
+    import React, { useState } from 'react'
+    import Child from './Child'
+
+    export default function Parent() {
+
+      var [userData,setUserData] = useState({id:0,name:"",email:""});
+
+      function getData(data){
+        setUserData({
+          id:data.id,
+          name:data.name,
+          email:data.email
+        })
+      }
+
+      return (
+        <div style={{border:"2px wavy orangered",margin:"12px",padding:"10px"}} >
+          <h2>Parent functional component example</h2>
+          <h4>Id : {userData.id}</h4>
+          <h4>Name : {userData.name}</h4>
+          <h4>Email : {userData.email}</h4>
+          <hr />
+          <Child getData={getData} />
+          
+        </div>
+      )
+    }
+
+    child.JSX
+    import React from 'react';
+
+    export default function Child(props) {
+      return (
+        <div style={{backgroundColor:"gray",color:"whitesmoke",margin:"12px",padding:"12px"}} >
+          <h2>Child functional component</h2>
+          <hr />
+          <button onClick={()=>{
+            props.getData({
+              id:101,
+              name:"Saiprasad Sahoo",
+              email:"sai@gmail.com"
+            })
+          }} >Send data to parent</button>
+        </div>
+      )
+    }
+
+
+
+
+
+    
+
+
+
+
+
+
+Class 6
+
+Class 7
+
+Class 8
+
+Class 9
+
+Class 10
+
+Class 11
+
+Class 12
+
+Class 13
+
+Class 14
+
+Class 15
+
+Class 16
+
+Class 17
+
+Class 18
+
+Class 19
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
